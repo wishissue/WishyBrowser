@@ -44,3 +44,6 @@ Thumbs.db
 # ad-blocking test tooling
 tools/adblock-test/node_modules/
 tools/adblock-test/package-lock.json
+
+# Base64-encoded keystores must never be committed either
+*.b64
