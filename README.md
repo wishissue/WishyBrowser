@@ -23,7 +23,7 @@
 <p align="center">
   <a href="https://github.com/wishissue/WishyBrowser/releases"><img src="assets/btn-download.svg" height="48" alt="Download the APK"></a>
   &nbsp;&nbsp;
-  <a href="https://wishissue.github.io/wishy-apps/donate.html"><img src="assets/btn-support.svg" height="48" alt="Support Wishy Browse"></a>
+  <a href="https://wishissue.github.io/wishy-apps/donate.html"><img src="assets/btn-support-top.svg" height="48" alt="Support Wishy Browse"></a>
 </p>
 
 <p align="center">
