@@ -15,14 +15,15 @@
   <a href="#screenshots"><img src="assets/nav-screenshots.svg" height="28" alt="Screenshots"></a>&nbsp;&nbsp;
   <a href="#features"><img src="assets/nav-features.svg" height="28" alt="Features"></a>&nbsp;&nbsp;
   <a href="#getting-started"><img src="assets/nav-install.svg" height="28" alt="Install"></a>&nbsp;&nbsp;
-  <a href="#privacy"><img src="assets/nav-privacy.svg" height="28" alt="Privacy"></a>&nbsp;&nbsp;
-  <a href="#support-the-project"><img src="assets/nav-support.svg" height="28" alt="Support"></a>
+  <a href="#privacy"><img src="assets/nav-privacy.svg" height="28" alt="Privacy"></a>
 </p>
 
 <br>
 
 <p align="center">
   <a href="https://github.com/wishissue/WishyBrowser/releases"><img src="assets/btn-download.svg" height="48" alt="Download the APK"></a>
+  &nbsp;&nbsp;
+  <a href="https://wishissue.github.io/wishy-apps/donate.html"><img src="assets/btn-support.svg" height="48" alt="Support Wishy Browse"></a>
 </p>
 
 <p align="center">
