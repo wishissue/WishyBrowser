@@ -32,12 +32,6 @@
 
 <br>
 
-<p align="center">
-  <img src="assets/stats.svg" width="70%" alt="About 46,000 ad and tracker hosts blocked, 18 privacy protections, 45 colour themes, 9 search engines">
-</p>
-
-<br>
-
 > [!NOTE]
 > Wishy Browse is a small independent project built on your TV's system WebView, so some sites may be rough or not work on your device. Please read [Known issues and limits](#known-issues-and-limits) and [tell me](#contact-and-bug-reports) if you hit a problem.
 
@@ -90,6 +84,14 @@ TV browsers are either awkward to drive with a remote or stuffed with phone-styl
 - **Private by default.** No accounts, no analytics, no crash reporting. The only thing the app sends on its own is one request to GitHub, at most once a day, asking whether a newer version exists (you can switch it off).
 - **Tiny.** The app has no engine of its own. It uses the system WebView, so the APK is only a few MB and one file works on every device.
 - **Free for real.** No ads, no paywall, no subscription.
+
+<br>
+
+<p align="center">
+  <img src="assets/stats.svg" width="100%" alt="About 46,000 ad and tracker hosts blocked, 18 privacy protections, 45 colour themes, 9 search engines">
+</p>
+
+<br>
 
 <p align="center">
   <picture>
