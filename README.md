@@ -5,34 +5,43 @@
   </picture>
 </p>
 
+<br>
+
 <p align="center">
-  <a href="#screenshots"><img src="assets/nav-screenshots.svg" height="36" alt="Screenshots"></a>
-  <a href="#features"><img src="assets/nav-features.svg" height="36" alt="Features"></a>
-  <a href="#getting-started"><img src="assets/nav-install.svg" height="36" alt="Install"></a>
-  <a href="#privacy"><img src="assets/nav-privacy.svg" height="36" alt="Privacy"></a>
-  <a href="#support-the-project"><img src="assets/nav-support.svg" height="36" alt="Support"></a>
+  <sub>Built for the couch: drive it with your remote, keep your browsing to yourself. <b>Free, open source and only a few MB.</b></sub>
 </p>
 
 <p align="center">
-  Built for the couch: drive it with your remote, keep your browsing to yourself.<br>
-  <strong>Free, open source and only a few MB.</strong>
+  <a href="#screenshots"><img src="assets/nav-screenshots.svg" height="28" alt="Screenshots"></a>&nbsp;&nbsp;
+  <a href="#features"><img src="assets/nav-features.svg" height="28" alt="Features"></a>&nbsp;&nbsp;
+  <a href="#getting-started"><img src="assets/nav-install.svg" height="28" alt="Install"></a>&nbsp;&nbsp;
+  <a href="#privacy"><img src="assets/nav-privacy.svg" height="28" alt="Privacy"></a>&nbsp;&nbsp;
+  <a href="#support-the-project"><img src="assets/nav-support.svg" height="28" alt="Support"></a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/wishissue/WishyBrowser/releases"><img src="assets/btn-download.svg" height="48" alt="Download the APK"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/wishissue/WishyBrowser/releases"><img src="assets/btn-download.svg" height="56" alt="Download the APK"></a>
+  <a href="https://github.com/wishissue/WishyBrowser/releases"><img src="https://img.shields.io/github/v/release/wishissue/WishyBrowser?style=flat-square&logo=github&label=Version&color=0166FF&labelColor=001B3E" alt="Version"></a>
+  <a href="https://github.com/wishissue/WishyBrowser/releases"><img src="https://img.shields.io/github/downloads/wishissue/WishyBrowser/total?style=flat-square&logo=cloud&label=Downloads&color=12A38A&labelColor=00473A" alt="Downloads"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/wishissue/WishyBrowser/releases"><img src="https://img.shields.io/github/v/release/wishissue/WishyBrowser?style=for-the-badge&logo=github&label=Version&color=0166FF&labelColor=001B3E" alt="Version"></a>
-  <a href="https://github.com/wishissue/WishyBrowser/releases"><img src="https://img.shields.io/github/downloads/wishissue/WishyBrowser/total?style=for-the-badge&logo=cloud&label=Downloads&color=12A38A&labelColor=00473A" alt="Downloads"></a>
-</p>
+<br>
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="About 46,000 ad and tracker hosts blocked, 18 privacy protections, 45 colour themes, 9 search engines">
+  <img src="assets/stats.svg" width="70%" alt="About 46,000 ad and tracker hosts blocked, 18 privacy protections, 45 colour themes, 9 search engines">
 </p>
+
+<br>
 
 > [!NOTE]
 > Wishy Browse is a small independent project built on your TV's system WebView, so some sites may be rough or not work on your device. Please read [Known issues and limits](#known-issues-and-limits) and [tell me](#contact-and-bug-reports) if you hit a problem.
+
+<br>
 
 <p align="center">
   <picture>
