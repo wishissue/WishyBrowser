@@ -1,10 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Variant 3: Bigger Circle Secondary Teal and Mint with Fat Black Border">
-  <circle cx="256" cy="256" r="182" fill="#BDEEEA" stroke="#1F1A16" stroke-width="24" />
-  <path d="M 276 62
-       C 366 62 414 128 408 214
-       C 402 296 426 420 340 444
-       C 256 468 92 396 72 312
-       C 52 228 186 62 276 62 Z" fill="#1F1A16" />
-  <circle cx="256" cy="256" r="78" fill="none" stroke="#BDEEEA" stroke-width="38" />
-  <circle cx="256" cy="256" r="59" fill="#1F1A16" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  
+  <circle cx="120" cy="120" r="92" fill="#F1E9DF" />
+
+  
+  <path fill-rule="evenodd" d="M 120,38
+           C 156,38 192,102 184,142
+           C 178,172 152,184 120,184
+           C 88,184 62,172 56,142
+           C 48,102 84,38 120,38 Z
+           M 120,102
+           A 18,18 0 1,0 120.01,102 Z" fill="#1F1A16" />
+
+  
+  <path fill-rule="evenodd" d="M 120,90
+           A 30,30 0 1,0 120.01,90 Z
+           M 120,102
+           A 18,18 0 1,1 119.99,102 Z" fill="#A8330F" />
 </svg>
