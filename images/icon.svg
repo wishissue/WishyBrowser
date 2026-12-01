@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Variant 3: Bigger Circle Secondary Teal and Mint (Transparent Background)">
-  <circle cx="256" cy="256" r="182" fill="#BDEEEA" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Variant 3: Bigger Circle Secondary Teal and Mint with Black Border">
+  <circle cx="256" cy="256" r="182" fill="#BDEEEA" stroke="#1F1A16" stroke-width="10" />
   <path d="M 276 62
        C 366 62 414 128 408 214
        C 402 296 426 420 340 444
